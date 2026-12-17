@@ -1,18 +1,19 @@
 {
-  "name": "{{id}}",
-  "version": "1.0.0",
-  "displayName": "{{name}}",
-  "description": "{{name}}",
+  "name": "net.narazaka.vrchat.mesh-subdivider",
+  "version": "0.1.0",
+  "displayName": "Mesh Subdivider",
+  "description": "Subdivide meshes partially with box / sphere volumes",
   "author": {
     "name": "Narazaka",
     "url": "https://github.com/Narazaka"
   },
   "license": "Zlib",
+  "documentationUrl": "https://github.com/Narazaka/MeshSubdivider#readme",
+  "changelogUrl": "https://github.com/Narazaka/MeshSubdivider#changelog",
   "type": "tool",
-  "url" : "https://github.com/Narazaka/{{repoName}}.git",
+  "url" : "https://github.com/Narazaka/MeshSubdivider.git",
   "unity": "2022.3",
   "vpmDependencies": {
-    "com.vrchat.avatars": ">=3.7.5",
-    "com.vrchat.worlds": ">=3.7.5"
+    "nadena.dev.ndmf": ">=1.14.0 <2.0.0-a"
   }
 }
