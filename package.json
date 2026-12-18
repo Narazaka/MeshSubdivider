@@ -1,6 +1,6 @@
 {
   "name": "net.narazaka.vrchat.mesh-subdivider",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "Mesh Subdivider",
   "description": "Subdivide meshes partially with box / sphere volumes",
   "author": {

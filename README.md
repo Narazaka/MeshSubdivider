@@ -57,6 +57,8 @@ Mesh Subdividerの「全体の細分量」は、範囲に関係なく対象メ�
 
 ## Changelog
 
+- 0.1.1
+  - Modular AvatarやBlendShape Transferより前に動作するように
 - 0.1.0
   - リリース
 
