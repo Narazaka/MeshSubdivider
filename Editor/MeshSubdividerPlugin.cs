@@ -17,9 +17,11 @@ namespace Narazaka.VRChat.MeshSubdivider.Editor
 
         protected override void Configure()
         {
+            // 細分化後のメッシュにシェイプキーが転写されるよう、BlendShape Transfer より先に実行する。
+            // BlendShape Transfer は Modular Avatar より先に動くので、その有無で順序が変わらないよう Modular Avatar も明示する。
             InPhase(BuildPhase.Transforming)
-                .AfterPlugin("nadena.dev.modular-avatar")
-                .AfterPlugin("nadena.dev.modular-avatar.late-transform-stages")
+                .BeforePlugin("jp.zunta.blendshape-transfer")
+                .BeforePlugin("nadena.dev.modular-avatar")
                 .Run("Subdivide meshes", Execute);
         }
 

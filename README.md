@@ -53,7 +53,7 @@ Mesh Subdividerの「全体の細分量」は、範囲に関係なく対象メ�
 
 - 段数を上げると頂点数が急に増えます（1段で最大約4倍）。「見積もり」で確認してください。
 - Clothコンポーネントが付いたSkinned Mesh Rendererは、頂点数が変わるとClothの設定と合わなくなります。
-- Modular Avatarの処理の後に実行されます。
+- Modular AvatarやBlendShape Transferの処理より前に実行されます。
 
 ## Changelog
 
