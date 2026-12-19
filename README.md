@@ -27,6 +27,8 @@ https://github.com/Narazaka/MeshSubdivider/releases/latest から `net.narazaka.
 
 範囲はいくつでも置けます。範囲が重なる所は、細かい方の指定が使われます。
 
+細分化の結果は、シーンビューにプレビューされます（NDMFプレビュー）。Mesh Subdividerの「プレビュー」のチェックを外すとオフになります。
+
 ### 細分量
 
 | 方式 | 内容 |

@@ -28,6 +28,11 @@ namespace Narazaka.VRChat.MeshSubdivider.Editor
         {
             var subdivider = (MeshSubdivider)target;
 
+            // NDMF の PublishedValue は同じ値の代入でも通知するので、変わったときだけ代入する。
+            EditorGUI.BeginChangeCheck();
+            var previewEnabled = EditorGUILayout.Toggle("プレビュー", MeshSubdividerPreview.Enabled);
+            if (EditorGUI.EndChangeCheck()) MeshSubdividerPreview.Enabled = previewEnabled;
+
             serializedObject.UpdateIfRequiredOrScript();
             var own = SubdividerScene.GetTargetRenderers(subdivider).Find(r => r.gameObject == subdivider.gameObject);
             if (own != null)

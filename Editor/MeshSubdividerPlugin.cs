@@ -22,7 +22,8 @@ namespace Narazaka.VRChat.MeshSubdivider.Editor
             InPhase(BuildPhase.Transforming)
                 .BeforePlugin("jp.zunta.blendshape-transfer")
                 .BeforePlugin("nadena.dev.modular-avatar")
-                .Run("Subdivide meshes", Execute);
+                .Run("Subdivide meshes", Execute)
+                .PreviewingWith(new MeshSubdividerPreview());
         }
 
         static bool IsExported(IObjectRegistry registry, MeshSubdivider subdivider, Renderer renderer)
